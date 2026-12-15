@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: types-protobuf
-  version: "7.35.1.20261122"
+  version: "7.35.1.20261215"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 705644f0c8618252eacf878047dc649b875eb8f4b7518df336513173334a1976
+  sha256: 7422df45fad6c1d1a96cec5ac9bdade7fe66c3f8a568aae1aa77bd64cf0fd3fd
 
 build:
   number: 0
